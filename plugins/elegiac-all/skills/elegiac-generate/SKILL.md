@@ -1,6 +1,6 @@
 ---
 name: elegiac-generate
-description: Generate one-off images, videos, image-to-video animations, and audio (speech, music, SFX) with Elegiac; list models/assets/productions; quote credits; poll jobs. Use for any one-off Elegiac generation, model or asset lookup, credit quote, or job status check.
+description: Generate one-off images, videos, image-to-video animations, audio (speech, music, SFX), and 3D models (generate, rig, animate) with Elegiac; list models/assets/productions; quote credits; poll jobs. Use for any one-off Elegiac generation, model or asset lookup, credit quote, or job status check.
 argument-hint: "[prompt or command]"
 references:
   - model-catalog.md
@@ -23,6 +23,13 @@ When choosing a model, consult `references/model-catalog.md`; when a result miss
 - List params (`referenceImageUrls`, `castMemberIds`, `assetIds`, …) are JSON arrays: send real arrays, never a quoted or comma-joined string (see conventions, List parameters). Read `billing` and `registration` off every job and stop polling when `requiresAction` is true.
 - Speech (`elevenlabs-v3`, `elevenlabs-v4`, `gemini-3-1-flash-tts`): `elevenlabs-v3` stays the default and the only ElevenLabs dialogue model; `elevenlabs-v4` is single-voice with `qualityTier` `standard` (default) or `turbo` (half price) — use it only when the user names V4. Pass `trailingSilenceMs` (default 300, up to 2000) rather than a trailing `...` when a read clips its last word.
 - Never expose or ask the user to paste permission grant tokens — approval retry is tokenless when the request is unchanged.
+
+## 3D models
+
+- Only when the user asks for a 3D model, rig or 3D animation. These are their own tools, not `list_models` entries: `generate_3d_model` (Tripo H3.5; `prompt`, one image via `assetId`/`imageUrl`, or `views` with a front plus at least one other side), `rig_3d_character` (Meshy rigging; Walk and Run included) and `animate_3d_character` (Hunyuan Motion; one take per call). All bill as video credits; quote with `quote_generation` `{ operation: "model3d", model3dTool, ...the tool's params }`.
+- Pass `kind: "character"` for anything that will be rigged; an `object` cannot be rigged later. Before rigging, look at the poster: if the character faces sideways or away, pass `facingYawDegrees` (0/90/180/270).
+- Each job takes minutes: call `wait_for_job` repeatedly (25 s at a time) and never start a second job for the same request. Take the next tool's `assetId` from `result.model3d.assetId`.
+- An animation is saved with status `needs-bake`; it is fitted to the character, free, the next time the user opens it in the 3D Studio. Say so; do not retry. `get_3d_model` lists files and clips; `list_assets` with `mediaType: "model3d"` finds 3D items.
 
 ## MCP Read Behavior
 

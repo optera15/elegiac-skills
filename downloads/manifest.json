@@ -1,5 +1,5 @@
 {
-  "version": "0.5.5",
+  "version": "0.5.6",
   "skillCount": 35,
   "artifacts": [
     {
@@ -42,8 +42,8 @@
         "elegiac-virtual-influencer",
         "elegiac-youtube-channel-kit"
       ],
-      "sizeBytes": 663216,
-      "sha256": "9c8ca10b8d66ec999337790a937d7455bc36a44b8e003246e80235d977bb2fe8"
+      "sizeBytes": 656480,
+      "sha256": "a16c82f1598137a80a581e7988cede81a51e7127cb1824a1089dd11df361baee"
     },
     {
       "file": "elegiac-filmmaker-plugin.zip",
@@ -63,8 +63,8 @@
         "elegiac-character-cast",
         "elegiac-launch-kit"
       ],
-      "sizeBytes": 343668,
-      "sha256": "47126e708b98301e8a8033bf994832248cdbabad2dcf8472accae8782b9213e3"
+      "sizeBytes": 340014,
+      "sha256": "2c7215bd480587f767f4ee93037fe21bac5a2ad71d7dbcdab5608291e8d9e7b7"
     },
     {
       "file": "elegiac-marketing-plugin.zip",
@@ -76,8 +76,8 @@
         "elegiac-ugc-ads",
         "elegiac-platform-cutdowns"
       ],
-      "sizeBytes": 152438,
-      "sha256": "bba6bbc1373f6fe5d12359a3a3edb0dd06d59efa8045e906ab45a32ae696df31"
+      "sizeBytes": 152215,
+      "sha256": "3f4513500da06cb0d01ec9859f4bbdccf4e393d76c146b7f4fe8394410e3cbda"
     },
     {
       "file": "elegiac-social-plugin.zip",
@@ -87,8 +87,8 @@
         "elegiac-content-calendar",
         "elegiac-thumbnail-cover"
       ],
-      "sizeBytes": 125200,
-      "sha256": "2258b38112278c9ba0c731d50ca639128ef64d922f0aa3b4ad99a4d20684bca2"
+      "sizeBytes": 124978,
+      "sha256": "ff3a60d4c628c51319677aa23163f817eb90f7227ea57a57d61fc3bc54629aed"
     },
     {
       "file": "elegiac-youtube-plugin.zip",
@@ -99,8 +99,8 @@
         "elegiac-shorts-factory",
         "elegiac-video-packaging"
       ],
-      "sizeBytes": 134084,
-      "sha256": "9b2e380f92451f5357d7cffa5a0a72c4f0a3e5d4e0fee71a128b154e9f05607f"
+      "sizeBytes": 134086,
+      "sha256": "6348b54afe812fb90d401ca4f20575c7a90332d8d49eb636eae91a2d6f1d5284"
     },
     {
       "file": "elegiac-studio-tools-plugin.zip",
@@ -117,8 +117,8 @@
         "elegiac-deliver-pack",
         "elegiac-production-kit"
       ],
-      "sizeBytes": 222816,
-      "sha256": "3358b9cfd4d9dc1d41003926221c7a883eef958583aae1938324efb464909313"
+      "sizeBytes": 220185,
+      "sha256": "b3bae4dd466b83b5f82f6e175b2a76bb6ed523e5b3acb5deed1c5f6019236333"
     },
     {
       "file": "elegiac-ad-variants-claude.zip",
@@ -216,8 +216,8 @@
       "skills": [
         "elegiac-character-cast"
       ],
-      "sizeBytes": 13600,
-      "sha256": "2cb503c25912bd3741ea2dda36572ff41cbaa2b58c49e0182c2f532c3ee28b4c"
+      "sizeBytes": 12914,
+      "sha256": "9a2e5395a3a8fbaad73b140fc915b9175872bb6bec7793230ee20f1f5816dfb2"
     },
     {
       "file": "elegiac-character-cast-codex.zip",
@@ -225,8 +225,8 @@
       "skills": [
         "elegiac-character-cast"
       ],
-      "sizeBytes": 13600,
-      "sha256": "2cb503c25912bd3741ea2dda36572ff41cbaa2b58c49e0182c2f532c3ee28b4c"
+      "sizeBytes": 12914,
+      "sha256": "9a2e5395a3a8fbaad73b140fc915b9175872bb6bec7793230ee20f1f5816dfb2"
     },
     {
       "file": "elegiac-content-calendar-claude.zip",
@@ -288,8 +288,8 @@
       "skills": [
         "elegiac-generate"
       ],
-      "sizeBytes": 20871,
-      "sha256": "eb721146d6c6834309c69f89fe3f31f944b8935e1945bdb60422acf5f426bd84"
+      "sizeBytes": 20510,
+      "sha256": "2d6e71461c8fc0f123500b39c562668ad6c75ee2e86c1b9ae468ed5b467b193e"
     },
     {
       "file": "elegiac-generate-codex.zip",
@@ -297,8 +297,8 @@
       "skills": [
         "elegiac-generate"
       ],
-      "sizeBytes": 20871,
-      "sha256": "eb721146d6c6834309c69f89fe3f31f944b8935e1945bdb60422acf5f426bd84"
+      "sizeBytes": 20510,
+      "sha256": "2d6e71461c8fc0f123500b39c562668ad6c75ee2e86c1b9ae468ed5b467b193e"
     },
     {
       "file": "elegiac-illustration-claude.zip",
@@ -306,8 +306,8 @@
       "skills": [
         "elegiac-illustration"
       ],
-      "sizeBytes": 21397,
-      "sha256": "6f7b0f6e38f494d2d2770aa0dd1a54cfb9e7b985aed5aa6e39ee0f011bdb4968"
+      "sizeBytes": 20486,
+      "sha256": "d66f067549711b3a7ef7e1889bd70fd790d6732be95c06d625502fc242984ec0"
     },
     {
       "file": "elegiac-illustration-codex.zip",
@@ -315,8 +315,8 @@
       "skills": [
         "elegiac-illustration"
       ],
-      "sizeBytes": 21397,
-      "sha256": "6f7b0f6e38f494d2d2770aa0dd1a54cfb9e7b985aed5aa6e39ee0f011bdb4968"
+      "sizeBytes": 20486,
+      "sha256": "d66f067549711b3a7ef7e1889bd70fd790d6732be95c06d625502fc242984ec0"
     },
     {
       "file": "elegiac-key-art-claude.zip",
@@ -324,8 +324,8 @@
       "skills": [
         "elegiac-key-art"
       ],
-      "sizeBytes": 20685,
-      "sha256": "46ee5004a10d5aea598a562099810b20668a50c9f9cf7e514c155a434c9774f1"
+      "sizeBytes": 20460,
+      "sha256": "5f119e3f6828efa78a58c8532e4ab1908d677499f73ca26fb3926f89e46f2589"
     },
     {
       "file": "elegiac-key-art-codex.zip",
@@ -333,8 +333,8 @@
       "skills": [
         "elegiac-key-art"
       ],
-      "sizeBytes": 20685,
-      "sha256": "46ee5004a10d5aea598a562099810b20668a50c9f9cf7e514c155a434c9774f1"
+      "sizeBytes": 20460,
+      "sha256": "5f119e3f6828efa78a58c8532e4ab1908d677499f73ca26fb3926f89e46f2589"
     },
     {
       "file": "elegiac-launch-kit-claude.zip",
@@ -360,8 +360,8 @@
       "skills": [
         "elegiac-location-scout"
       ],
-      "sizeBytes": 16066,
-      "sha256": "488610eb50895e5bd3bb5232b8adf639715063a7a6bf43e0152813e5bc800619"
+      "sizeBytes": 15380,
+      "sha256": "2e3fd4f3d6d1722e0f533f72dd555661a0caa2957adcda3a393804367ddead58"
     },
     {
       "file": "elegiac-location-scout-codex.zip",
@@ -369,8 +369,8 @@
       "skills": [
         "elegiac-location-scout"
       ],
-      "sizeBytes": 16066,
-      "sha256": "488610eb50895e5bd3bb5232b8adf639715063a7a6bf43e0152813e5bc800619"
+      "sizeBytes": 15380,
+      "sha256": "2e3fd4f3d6d1722e0f533f72dd555661a0caa2957adcda3a393804367ddead58"
     },
     {
       "file": "elegiac-microdrama-claude.zip",
@@ -396,8 +396,8 @@
       "skills": [
         "elegiac-model-compare"
       ],
-      "sizeBytes": 16849,
-      "sha256": "9dd20710c98db93f786b59d99c92a125db0690da180f03c5bf10df644817cef5"
+      "sizeBytes": 16624,
+      "sha256": "a1c44ab4be1256ec0ac2e54030efaa6cfcd4fe738ee2f1dfc7a97f0cb6da4d40"
     },
     {
       "file": "elegiac-model-compare-codex.zip",
@@ -405,8 +405,8 @@
       "skills": [
         "elegiac-model-compare"
       ],
-      "sizeBytes": 16849,
-      "sha256": "9dd20710c98db93f786b59d99c92a125db0690da180f03c5bf10df644817cef5"
+      "sizeBytes": 16624,
+      "sha256": "a1c44ab4be1256ec0ac2e54030efaa6cfcd4fe738ee2f1dfc7a97f0cb6da4d40"
     },
     {
       "file": "elegiac-narrated-video-claude.zip",
@@ -468,8 +468,8 @@
       "skills": [
         "elegiac-product-shots"
       ],
-      "sizeBytes": 20721,
-      "sha256": "9378126133f1250c428740465b20bf7c603ae7251bdb6ecc4047c69b765b286a"
+      "sizeBytes": 20496,
+      "sha256": "045383acf33f9191acb02f9f8c9fac843d0234b9cef184f0ca75230126856bab"
     },
     {
       "file": "elegiac-product-shots-codex.zip",
@@ -477,8 +477,8 @@
       "skills": [
         "elegiac-product-shots"
       ],
-      "sizeBytes": 20721,
-      "sha256": "9378126133f1250c428740465b20bf7c603ae7251bdb6ecc4047c69b765b286a"
+      "sizeBytes": 20496,
+      "sha256": "045383acf33f9191acb02f9f8c9fac843d0234b9cef184f0ca75230126856bab"
     },
     {
       "file": "elegiac-production-audit-claude.zip",
@@ -522,8 +522,8 @@
       "skills": [
         "elegiac-prompt-doctor"
       ],
-      "sizeBytes": 19640,
-      "sha256": "911e5324e07d316cb5bffb8564fe6eac604fbc23c58fd4ac2e0442247c02444b"
+      "sizeBytes": 18729,
+      "sha256": "41c5fc49d420af9bd32c1b09d2f171fc26cbc01c9f00e5e553df5b30e3c15348"
     },
     {
       "file": "elegiac-prompt-doctor-codex.zip",
@@ -531,8 +531,8 @@
       "skills": [
         "elegiac-prompt-doctor"
       ],
-      "sizeBytes": 19640,
-      "sha256": "911e5324e07d316cb5bffb8564fe6eac604fbc23c58fd4ac2e0442247c02444b"
+      "sizeBytes": 18729,
+      "sha256": "41c5fc49d420af9bd32c1b09d2f171fc26cbc01c9f00e5e553df5b30e3c15348"
     },
     {
       "file": "elegiac-scene-continuity-claude.zip",
@@ -540,8 +540,8 @@
       "skills": [
         "elegiac-scene-continuity"
       ],
-      "sizeBytes": 14289,
-      "sha256": "04e9f35f036dd87b22e6f6ead59b24cc778cf3cac8c74b14f62fedc09714de59"
+      "sizeBytes": 13603,
+      "sha256": "39dd029ad71f3f4e8240d6c3f7a2ea7dbd29ffd36d1553255b60fefe3a84132f"
     },
     {
       "file": "elegiac-scene-continuity-codex.zip",
@@ -549,8 +549,8 @@
       "skills": [
         "elegiac-scene-continuity"
       ],
-      "sizeBytes": 14289,
-      "sha256": "04e9f35f036dd87b22e6f6ead59b24cc778cf3cac8c74b14f62fedc09714de59"
+      "sizeBytes": 13603,
+      "sha256": "39dd029ad71f3f4e8240d6c3f7a2ea7dbd29ffd36d1553255b60fefe3a84132f"
     },
     {
       "file": "elegiac-shorts-factory-claude.zip",
@@ -576,8 +576,8 @@
       "skills": [
         "elegiac-shotlist"
       ],
-      "sizeBytes": 14051,
-      "sha256": "191f636d0f384290e4b57e1cc088a97683556ffa48481912983bbc39f0fd7b3d"
+      "sizeBytes": 13365,
+      "sha256": "73fcf11c55ab87df6865df76139eeee812c10568e6136555a02b4c8ade0cd010"
     },
     {
       "file": "elegiac-shotlist-codex.zip",
@@ -585,8 +585,8 @@
       "skills": [
         "elegiac-shotlist"
       ],
-      "sizeBytes": 14051,
-      "sha256": "191f636d0f384290e4b57e1cc088a97683556ffa48481912983bbc39f0fd7b3d"
+      "sizeBytes": 13365,
+      "sha256": "73fcf11c55ab87df6865df76139eeee812c10568e6136555a02b4c8ade0cd010"
     },
     {
       "file": "elegiac-story-bible-claude.zip",
@@ -612,8 +612,8 @@
       "skills": [
         "elegiac-storyboard"
       ],
-      "sizeBytes": 13717,
-      "sha256": "22ba99c99a8fbc382d194a78f6a00ddca2568c1954c361b3cb58fe98a332f001"
+      "sizeBytes": 13031,
+      "sha256": "9073d384ff23cf003922a745f4bcb8cb4344233827c7055141b70af097c70d32"
     },
     {
       "file": "elegiac-storyboard-codex.zip",
@@ -621,8 +621,8 @@
       "skills": [
         "elegiac-storyboard"
       ],
-      "sizeBytes": 13717,
-      "sha256": "22ba99c99a8fbc382d194a78f6a00ddca2568c1954c361b3cb58fe98a332f001"
+      "sizeBytes": 13031,
+      "sha256": "9073d384ff23cf003922a745f4bcb8cb4344233827c7055141b70af097c70d32"
     },
     {
       "file": "elegiac-style-explorer-claude.zip",
@@ -630,8 +630,8 @@
       "skills": [
         "elegiac-style-explorer"
       ],
-      "sizeBytes": 18643,
-      "sha256": "d1744c914d28a267df5d1f53756b48c00c616d50bc040dbdf80cacfd939366a8"
+      "sizeBytes": 18418,
+      "sha256": "747eeea07c0ba104ff63700af67f02305158c11f3b7021777b7a89d5d5b0a7c6"
     },
     {
       "file": "elegiac-style-explorer-codex.zip",
@@ -639,8 +639,8 @@
       "skills": [
         "elegiac-style-explorer"
       ],
-      "sizeBytes": 18643,
-      "sha256": "d1744c914d28a267df5d1f53756b48c00c616d50bc040dbdf80cacfd939366a8"
+      "sizeBytes": 18418,
+      "sha256": "747eeea07c0ba104ff63700af67f02305158c11f3b7021777b7a89d5d5b0a7c6"
     },
     {
       "file": "elegiac-thumbnail-cover-claude.zip",
@@ -648,8 +648,8 @@
       "skills": [
         "elegiac-thumbnail-cover"
       ],
-      "sizeBytes": 21337,
-      "sha256": "e28edf27f783040f53e72f6fc86de6bc3e306d40e27e692037f91957cb32ebf8"
+      "sizeBytes": 21112,
+      "sha256": "b618ba62a737873194478a8f9cc839dff28b41114432b31f180fd022f6434da2"
     },
     {
       "file": "elegiac-thumbnail-cover-codex.zip",
@@ -657,8 +657,8 @@
       "skills": [
         "elegiac-thumbnail-cover"
       ],
-      "sizeBytes": 21337,
-      "sha256": "e28edf27f783040f53e72f6fc86de6bc3e306d40e27e692037f91957cb32ebf8"
+      "sizeBytes": 21112,
+      "sha256": "b618ba62a737873194478a8f9cc839dff28b41114432b31f180fd022f6434da2"
     },
     {
       "file": "elegiac-trailer-kit-claude.zip",
@@ -790,8 +790,8 @@
         "elegiac-virtual-influencer",
         "elegiac-youtube-channel-kit"
       ],
-      "sizeBytes": 580851,
-      "sha256": "01d0ed920d34b8f6840d308e04e7be0821e95a4eab5b1db42966533a1c1d2b0e"
+      "sizeBytes": 574113,
+      "sha256": "93d76d039ce2a529b670c2e43d47d2e50792778b92c0e609e7e61c31fec703f8"
     }
   ]
 }

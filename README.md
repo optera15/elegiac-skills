@@ -20,7 +20,7 @@ before spending, and mutating calls may pause on an approval link in your Elegia
 
 ### Claude Desktop / Cowork
 
-1. **[Download Elegiac — All Skills](https://github.com/optera15/elegiac-skills/raw/refs/heads/main/downloads/elegiac-all-plugin.zip)** (35 skills, version 0.5.5).
+1. **[Download Elegiac — All Skills](https://github.com/optera15/elegiac-skills/raw/refs/heads/main/downloads/elegiac-all-plugin.zip)** (35 skills, version 0.5.6).
 2. Open **Customize → Plugins**, choose the option to upload a plugin, and select the ZIP as downloaded.
 3. Connect the included Elegiac connector and sign in to your Elegiac account. If your build does not add the connector, use the [manual connector setup](#manual-connector-setup) below.
 4. Start a fresh conversation in the Claude mode where the plugin is available and run the read-only check below.
@@ -173,7 +173,7 @@ Studio tools: one-off generation, boards, brand memory, style exploration, illus
 
 | Skill | What it does |
 |---|---|
-| [`elegiac-generate`](https://github.com/optera15/elegiac-skills/raw/refs/heads/main/downloads/elegiac-generate-claude.zip) | Generate one-off images, videos, image-to-video animations, and audio (speech, music, SFX) with Elegiac; list models/assets/productions; quote credits; poll jobs. Use for any one-off Elegiac generation, model or asset lookup, credit quote, or job status check. |
+| [`elegiac-generate`](https://github.com/optera15/elegiac-skills/raw/refs/heads/main/downloads/elegiac-generate-claude.zip) | Generate one-off images, videos, image-to-video animations, audio (speech, music, SFX), and 3D models (generate, rig, animate) with Elegiac; list models/assets/productions; quote credits; poll jobs. Use for any one-off Elegiac generation, model or asset lookup, credit quote, or job status check. |
 | [`elegiac-board-workspace`](https://github.com/optera15/elegiac-skills/raw/refs/heads/main/downloads/elegiac-board-workspace-claude.zip) | Organize Elegiac outputs into Production Boards: scene boards, trailer-kit boards, character boards, pitch boards, and launch-kit boards. Use after generating or finding assets/workflows when the user wants results placed into a usable filmmaker work surface. |
 | [`elegiac-brand-memory`](https://github.com/optera15/elegiac-skills/raw/refs/heads/main/downloads/elegiac-brand-memory-claude.zip) | Use Elegiac brand kits, visual systems, production memory, approved references, and continuity constraints. Use when the user asks for on-brand visuals, recurring campaign style, visual consistency, or governance-aware generation. |
 | [`elegiac-style-explorer`](https://github.com/optera15/elegiac-skills/raw/refs/heads/main/downloads/elegiac-style-explorer-claude.zip) | Explore visual styles systematically with Elegiac — direction grids converging on a reusable style system. Use when the user asks to explore styles, see multiple directions or versions in different styles, find a look, or develop the visual identity for a project or brand. |
