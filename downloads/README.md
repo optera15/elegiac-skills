@@ -1,6 +1,6 @@
 # Elegiac downloads
 
-Version **0.5.6** · **35 skills** · [Installation instructions](../README.md#install)
+Version **0.5.7** · **35 skills** · [Installation instructions](../README.md#install)
 
 ## Recommended: all skills
 
