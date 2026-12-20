@@ -1,5 +1,5 @@
 {
-  "version": "0.5.7",
+  "version": "0.5.8",
   "skillCount": 35,
   "artifacts": [
     {
@@ -42,8 +42,8 @@
         "elegiac-virtual-influencer",
         "elegiac-youtube-channel-kit"
       ],
-      "sizeBytes": 657239,
-      "sha256": "837655fbed9a201d354b704bc5cedec7e15ab54d1d6529e4371327407b1b0569"
+      "sizeBytes": 662479,
+      "sha256": "02f1f215e57d2c9b109f5d2e5bb83cb26de969a59ab2eb5edc6a9237ac0e5fb4"
     },
     {
       "file": "elegiac-filmmaker-plugin.zip",
@@ -63,8 +63,8 @@
         "elegiac-character-cast",
         "elegiac-launch-kit"
       ],
-      "sizeBytes": 340109,
-      "sha256": "f6933cac1c77e66c174e5033a4cdc5d0ec104cfe8ef33f88df8c99f332b7fb1a"
+      "sizeBytes": 340764,
+      "sha256": "e920891075c46b5ab0a84924419493839e8cd6628fb4d3e7db11023856cc906f"
     },
     {
       "file": "elegiac-marketing-plugin.zip",
@@ -76,8 +76,8 @@
         "elegiac-ugc-ads",
         "elegiac-platform-cutdowns"
       ],
-      "sizeBytes": 152310,
-      "sha256": "0f362e7c82e5320cec7c5601b74e8c4923061f96049273f613cd2c4bd7afd3a7"
+      "sizeBytes": 152966,
+      "sha256": "bf1ce7b6488ef5078cddcf0500ad2d786dbeabc61697552667fde22c6b0e3034"
     },
     {
       "file": "elegiac-social-plugin.zip",
@@ -87,8 +87,8 @@
         "elegiac-content-calendar",
         "elegiac-thumbnail-cover"
       ],
-      "sizeBytes": 125072,
-      "sha256": "a224e6f2032ccdbcef33f5accef6d86041436539edcf1b7e46758dbf4a4e1726"
+      "sizeBytes": 125728,
+      "sha256": "9ddffde6a2543a97a90ac47112c632e496e316e3c5a4363a8632321810bb4429"
     },
     {
       "file": "elegiac-youtube-plugin.zip",
@@ -100,7 +100,7 @@
         "elegiac-video-packaging"
       ],
       "sizeBytes": 134086,
-      "sha256": "db94ee6048421e8002c57497b69d66fe1cb29483b89bab9e3f717818a264e94a"
+      "sha256": "3209f0bcaf7ac62b41a23ea9f1cc35e4a415e5c54d01e6a327075b733f7b73bb"
     },
     {
       "file": "elegiac-studio-tools-plugin.zip",
@@ -117,8 +117,8 @@
         "elegiac-deliver-pack",
         "elegiac-production-kit"
       ],
-      "sizeBytes": 220659,
-      "sha256": "d535260861c2106685e692ba87e3aba22b399278e01e994cdb40a9eebfaad357"
+      "sizeBytes": 223934,
+      "sha256": "5078fd2804d722eba00176e5d88d7a86a87f7472fff1bab886444595201b852b"
     },
     {
       "file": "elegiac-ad-variants-claude.zip",
@@ -288,8 +288,8 @@
       "skills": [
         "elegiac-generate"
       ],
-      "sizeBytes": 20605,
-      "sha256": "3cfffc264ca9924571b12b740037caa91e282e113872dac91f3592880a084be8"
+      "sizeBytes": 21260,
+      "sha256": "5d9ad8375b8076c9d2d6671b038a598954dd3ea7a6d07dbbff647852c3944a06"
     },
     {
       "file": "elegiac-generate-codex.zip",
@@ -297,8 +297,8 @@
       "skills": [
         "elegiac-generate"
       ],
-      "sizeBytes": 20605,
-      "sha256": "3cfffc264ca9924571b12b740037caa91e282e113872dac91f3592880a084be8"
+      "sizeBytes": 21260,
+      "sha256": "5d9ad8375b8076c9d2d6671b038a598954dd3ea7a6d07dbbff647852c3944a06"
     },
     {
       "file": "elegiac-illustration-claude.zip",
@@ -306,8 +306,8 @@
       "skills": [
         "elegiac-illustration"
       ],
-      "sizeBytes": 20581,
-      "sha256": "a453327e45aab07af48f13b812ed0f53fc6884f6e31287e2c59b93e48ddcb4ec"
+      "sizeBytes": 21236,
+      "sha256": "fc1dc9c9d108bcca53675427d60c42f22a3eeb93a9a171479547da98d559580a"
     },
     {
       "file": "elegiac-illustration-codex.zip",
@@ -315,8 +315,8 @@
       "skills": [
         "elegiac-illustration"
       ],
-      "sizeBytes": 20581,
-      "sha256": "a453327e45aab07af48f13b812ed0f53fc6884f6e31287e2c59b93e48ddcb4ec"
+      "sizeBytes": 21236,
+      "sha256": "fc1dc9c9d108bcca53675427d60c42f22a3eeb93a9a171479547da98d559580a"
     },
     {
       "file": "elegiac-key-art-claude.zip",
@@ -324,8 +324,8 @@
       "skills": [
         "elegiac-key-art"
       ],
-      "sizeBytes": 20555,
-      "sha256": "e95cbffcf085a8dc57ce4c3e81ed6f4de30fa4c0dc506db2ad0373cf03ffcd62"
+      "sizeBytes": 21210,
+      "sha256": "01b438111bfeee6dbfeacfc1a944501547b9c0ffe5411b51a6b717f3d2e8a11e"
     },
     {
       "file": "elegiac-key-art-codex.zip",
@@ -333,8 +333,8 @@
       "skills": [
         "elegiac-key-art"
       ],
-      "sizeBytes": 20555,
-      "sha256": "e95cbffcf085a8dc57ce4c3e81ed6f4de30fa4c0dc506db2ad0373cf03ffcd62"
+      "sizeBytes": 21210,
+      "sha256": "01b438111bfeee6dbfeacfc1a944501547b9c0ffe5411b51a6b717f3d2e8a11e"
     },
     {
       "file": "elegiac-launch-kit-claude.zip",
@@ -396,8 +396,8 @@
       "skills": [
         "elegiac-model-compare"
       ],
-      "sizeBytes": 16719,
-      "sha256": "800eb7dafdea744b9cb62f94202682ff0d094f543d53831fc67ebff236874f5b"
+      "sizeBytes": 17374,
+      "sha256": "0352a0a19b78d451e681c7ccc6f052a7b54119c9b5d521e4f3ec53adac5bf013"
     },
     {
       "file": "elegiac-model-compare-codex.zip",
@@ -405,8 +405,8 @@
       "skills": [
         "elegiac-model-compare"
       ],
-      "sizeBytes": 16719,
-      "sha256": "800eb7dafdea744b9cb62f94202682ff0d094f543d53831fc67ebff236874f5b"
+      "sizeBytes": 17374,
+      "sha256": "0352a0a19b78d451e681c7ccc6f052a7b54119c9b5d521e4f3ec53adac5bf013"
     },
     {
       "file": "elegiac-narrated-video-claude.zip",
@@ -468,8 +468,8 @@
       "skills": [
         "elegiac-product-shots"
       ],
-      "sizeBytes": 20591,
-      "sha256": "7ffad2b2efeae2396cb0192a479935a3fa7b9996b4691b2dac8cf7642b601e1b"
+      "sizeBytes": 21246,
+      "sha256": "858b8f1dc1bc572d5ec2e736d4535c7659041b769b12fdf4f7e978ebd95417b3"
     },
     {
       "file": "elegiac-product-shots-codex.zip",
@@ -477,8 +477,8 @@
       "skills": [
         "elegiac-product-shots"
       ],
-      "sizeBytes": 20591,
-      "sha256": "7ffad2b2efeae2396cb0192a479935a3fa7b9996b4691b2dac8cf7642b601e1b"
+      "sizeBytes": 21246,
+      "sha256": "858b8f1dc1bc572d5ec2e736d4535c7659041b769b12fdf4f7e978ebd95417b3"
     },
     {
       "file": "elegiac-production-audit-claude.zip",
@@ -522,8 +522,8 @@
       "skills": [
         "elegiac-prompt-doctor"
       ],
-      "sizeBytes": 18824,
-      "sha256": "efab5dd80d582d8e2a47437f202553403d49280412beeb313194c428acb90e01"
+      "sizeBytes": 19479,
+      "sha256": "0a2438bb91e59e91784c0b65604657720292d11511648ca059eeb91b03a1ffdc"
     },
     {
       "file": "elegiac-prompt-doctor-codex.zip",
@@ -531,8 +531,8 @@
       "skills": [
         "elegiac-prompt-doctor"
       ],
-      "sizeBytes": 18824,
-      "sha256": "efab5dd80d582d8e2a47437f202553403d49280412beeb313194c428acb90e01"
+      "sizeBytes": 19479,
+      "sha256": "0a2438bb91e59e91784c0b65604657720292d11511648ca059eeb91b03a1ffdc"
     },
     {
       "file": "elegiac-scene-continuity-claude.zip",
@@ -630,8 +630,8 @@
       "skills": [
         "elegiac-style-explorer"
       ],
-      "sizeBytes": 18512,
-      "sha256": "c905b74aea47b467a2f31b931dacac0775d05e3c82290bcd7bd123ff5b52136b"
+      "sizeBytes": 19167,
+      "sha256": "793539cba6fbfc509d422d5ff5da03d26f5f76d4053b6ed90b6c8b4c94450872"
     },
     {
       "file": "elegiac-style-explorer-codex.zip",
@@ -639,8 +639,8 @@
       "skills": [
         "elegiac-style-explorer"
       ],
-      "sizeBytes": 18512,
-      "sha256": "c905b74aea47b467a2f31b931dacac0775d05e3c82290bcd7bd123ff5b52136b"
+      "sizeBytes": 19167,
+      "sha256": "793539cba6fbfc509d422d5ff5da03d26f5f76d4053b6ed90b6c8b4c94450872"
     },
     {
       "file": "elegiac-thumbnail-cover-claude.zip",
@@ -648,8 +648,8 @@
       "skills": [
         "elegiac-thumbnail-cover"
       ],
-      "sizeBytes": 21207,
-      "sha256": "bda44c4a84f38902f4e5c860f00e2558a1ec8c5053624f2b9499cc5be8496448"
+      "sizeBytes": 21862,
+      "sha256": "3c1098cc4bde8edb221ca45c3961ffcf674dafefc52fc5c0c6d92986bb345e3e"
     },
     {
       "file": "elegiac-thumbnail-cover-codex.zip",
@@ -657,8 +657,8 @@
       "skills": [
         "elegiac-thumbnail-cover"
       ],
-      "sizeBytes": 21207,
-      "sha256": "bda44c4a84f38902f4e5c860f00e2558a1ec8c5053624f2b9499cc5be8496448"
+      "sizeBytes": 21862,
+      "sha256": "3c1098cc4bde8edb221ca45c3961ffcf674dafefc52fc5c0c6d92986bb345e3e"
     },
     {
       "file": "elegiac-trailer-kit-claude.zip",
@@ -790,8 +790,8 @@
         "elegiac-virtual-influencer",
         "elegiac-youtube-channel-kit"
       ],
-      "sizeBytes": 574872,
-      "sha256": "1da4196f9c77908f2f16dc6c44735a3bfb7107d7faf376152d11ed9defa3bc3b"
+      "sizeBytes": 580112,
+      "sha256": "f95ca79e860f7182efdc83eb449dd222bca86e24557f56666d400d5c3977cc9d"
     }
   ]
 }

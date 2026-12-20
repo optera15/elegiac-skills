@@ -183,11 +183,11 @@
     "zips": {
       "codex": {
         "file": "elegiac-generate-codex.zip",
-        "sizeBytes": 20605
+        "sizeBytes": 21260
       },
       "claude": {
         "file": "elegiac-generate-claude.zip",
-        "sizeBytes": 20605
+        "sizeBytes": 21260
       }
     }
   },
@@ -204,11 +204,11 @@
     "zips": {
       "codex": {
         "file": "elegiac-illustration-codex.zip",
-        "sizeBytes": 20581
+        "sizeBytes": 21236
       },
       "claude": {
         "file": "elegiac-illustration-claude.zip",
-        "sizeBytes": 20581
+        "sizeBytes": 21236
       }
     }
   },
@@ -225,11 +225,11 @@
     "zips": {
       "codex": {
         "file": "elegiac-key-art-codex.zip",
-        "sizeBytes": 20555
+        "sizeBytes": 21210
       },
       "claude": {
         "file": "elegiac-key-art-claude.zip",
-        "sizeBytes": 20555
+        "sizeBytes": 21210
       }
     }
   },
@@ -304,11 +304,11 @@
     "zips": {
       "codex": {
         "file": "elegiac-model-compare-codex.zip",
-        "sizeBytes": 16719
+        "sizeBytes": 17374
       },
       "claude": {
         "file": "elegiac-model-compare-claude.zip",
-        "sizeBytes": 16719
+        "sizeBytes": 17374
       }
     }
   },
@@ -385,11 +385,11 @@
     "zips": {
       "codex": {
         "file": "elegiac-product-shots-codex.zip",
-        "sizeBytes": 20591
+        "sizeBytes": 21246
       },
       "claude": {
         "file": "elegiac-product-shots-claude.zip",
-        "sizeBytes": 20591
+        "sizeBytes": 21246
       }
     }
   },
@@ -440,11 +440,11 @@
     "zips": {
       "codex": {
         "file": "elegiac-prompt-doctor-codex.zip",
-        "sizeBytes": 18824
+        "sizeBytes": 19479
       },
       "claude": {
         "file": "elegiac-prompt-doctor-claude.zip",
-        "sizeBytes": 18824
+        "sizeBytes": 19479
       }
     }
   },
@@ -559,11 +559,11 @@
     "zips": {
       "codex": {
         "file": "elegiac-style-explorer-codex.zip",
-        "sizeBytes": 18512
+        "sizeBytes": 19167
       },
       "claude": {
         "file": "elegiac-style-explorer-claude.zip",
-        "sizeBytes": 18512
+        "sizeBytes": 19167
       }
     }
   },
@@ -580,11 +580,11 @@
     "zips": {
       "codex": {
         "file": "elegiac-thumbnail-cover-codex.zip",
-        "sizeBytes": 21207
+        "sizeBytes": 21862
       },
       "claude": {
         "file": "elegiac-thumbnail-cover-claude.zip",
-        "sizeBytes": 21207
+        "sizeBytes": 21862
       }
     }
   },
